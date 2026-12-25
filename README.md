@@ -1,3 +1,3 @@
 ## hello! 👋
 
-Hello, I am Rushil! I'm planning to study CS and am interested in research, design, and building new things.
+Hello, I am Rushil! I study CS and am interested in the intersection of everyday interactions and AI.
